@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Nisarga ❤️</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+    .heart {
+      font-size: 3rem;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    section {
+      padding: 80px 20px;
+      background: #fff;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      font-family: 'Playfair Display', serif;
+      margin-bottom: 40px;
+      font-size: 2.5rem;
+    }
+    .message {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: center;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 40px;
+    }
+    .gallery div {
+      background: #f8f8f8;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #aaa;
+      font-size: 0.9rem;
+      border-radius: 12px;
+    }
+    .final {
+      background: linear-gradient(135deg, #ee9ca7, #ffdde1);
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    .final h2 {
+      color: #fff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  .slider{position:relative;max-width:600px;margin:40px auto;border-radius:16px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,0.2)}.slide{display:none;width:100%;height:auto}.slide.active{display:block}.prev,.next{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.5);color:#fff;border:none;padding:10px 15px;font-size:20px;cursor:pointer;border-radius:50%}.prev{left:10px}.next{right:10px}html { scroll-behavior: smooth; }
+
+@media (max-width: 768px) {
+  header h1 { font-size: 2.4rem; }
+  header p { font-size: 1rem; padding: 0 10px; }
+  h2 { font-size: 2rem; }
+  .slider { max-width: 95%; }
+  .prev, .next { padding: 8px 12px; font-size: 18px; }
+}
+</style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <nav style="position:fixed;top:0;width:100%;background:rgba(0,0,0,0.4);padding:10px;text-align:center;z-index:1000;">
+    <a href="#home" style="color:#fff;margin:0 15px;text-decoration:none;font-weight:500;">Home</a>
+    <a href="#letter" style="color:#fff;margin:0 15px;text-decoration:none;font-weight:500;">Letter</a>
+    <a href="#memories" style="color:#fff;margin:0 15px;text-decoration:none;font-weight:500;">Memories</a>
+    <a href="#love" style="color:#fff;margin:0 15px;text-decoration:none;font-weight:500;">Forever</a>
+  </nav>
+
+
+  <header id="home">
+    <div class="heart">❤️</div>
+    <h1>Happy Birthday, Nisarga ❤️</h1>
+    <p>Today isn’t just your birthday, Nisarga. It’s the day the world became more beautiful.</p>
+  </header>
+
+  <section id="letter">
+    <div class="container">
+      <h2>A Letter for You</h2>
+      <p class="message">
+        From the moment you walked into my life, everything changed — the way I smile,
+        the way I dream, the way I see the future. You are my comfort, my chaos,
+        my calm, and my forever favorite person. On your birthday, I just want you
+        to know how deeply you are loved — today, tomorrow, and always.
+      </p>
+    </div>
+  </section>
+
+  <section id="memories">
+  <div class="container">
+    <h2>Our Little Memories</h2>
+    <div class="slider">
+      <img src="img1.jpg" class="slide active">
+      <img src="img2.jpg" class="slide">
+      <img src="img3.jpg" class="slide">
+      <img src="img4.jpg" class="slide">
+      <img src="img5.jpg" class="slide">
+      <img src="img6.jpg" class="slide">
+      <button class="prev">❮</button>
+      <button class="next">❯</button>
+    </div>
+  </div>
+</section>
+
+  <section class="final" id="love">
+    <h2>One Last Thing…</h2>
+    <p class="message">
+      No matter where life takes us, my hand will always reach for yours.
+      Happy Birthday, my girl. I choose you — every single day. ❤️
+    </p>
+  </section>
+
+  <footer>
+    Made with love, just for you ✨
+  </footer>
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let index = 0;
+
+function showSlide(i) {
+  slides.forEach(s => s.classList.remove('active'));
+  slides[i].classList.add('active');
+}
+
+const nextBtn = document.querySelector('.next');
+const prevBtn = document.querySelector('.prev');
+
+nextBtn.onclick = () => {
+  index = (index + 1) % slides.length;
+  showSlide(index);
+};
+
+prevBtn.onclick = () => {
+  index = (index - 1 + slides.length) % slides.length;
+  showSlide(index);
+};
+
+// TOUCH SUPPORT FOR MOBILE
+let startX = 0;
+let endX = 0;
+
+const slider = document.querySelector('.slider');
+
+slider.addEventListener('touchstart', e => {
+  startX = e.touches[0].clientX;
+});
+
+slider.addEventListener('touchend', e => {
+  endX = e.changedTouches[0].clientX;
+  handleSwipe();
+});
+
+function handleSwipe() {
+  if (startX - endX > 50) {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+  }
+  if (endX - startX > 50) {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+  }
+}
+</script>
+</body>
+</html>
